@@ -27,8 +27,11 @@ It exposes one tool, `get_usage`, and only reads what the app has published — 
 ## Update
 
 ```sh
+brew update
 brew upgrade tokenration
 ```
+
+Homebrew refreshes taps only once a day by default, so `brew update` first makes sure `brew upgrade` sees a version the tap has offered since Homebrew last refreshed it. From 1.2.2, TokenRation tells you when the cask offers a newer version.
 
 ## Uninstall
 
