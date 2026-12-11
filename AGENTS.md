@@ -8,7 +8,7 @@ Homebrew **cask tap** for [TokenRation](https://github.com/MilosRandelovic/token
 
 ## Contracts and fixtures
 
-- **Keep the shape of the `version` and `sha256` lines**, because installed TokenRation builds from 1.2.2 on read the `version` line from this repository's `main` to tell whether an update is available, and TokenRation's release parses both lines to rewrite them, so no edit, `brew style --fix` included, changes how either line is written. The shape itself is the contract in TokenRation's [AGENTS.md](https://github.com/MilosRandelovic/tokenration/blob/main/AGENTS.md#contracts-and-fixtures). Nothing in this repository checks it: a reshape that `brew style` accepts passes this repository's CI, installed apps from 1.2.2 on log `unreadable cask` and announce nothing until the line is restored, and TokenRation's next release refuses the cask.
+- **Keep the shape of the `version` and `sha256` lines, under any edit, `brew style --fix` included,** because installed TokenRation builds from 1.2.2 on read the `version` line from this repository's `main` to tell whether an update is available, and TokenRation's release parses both lines to rewrite them. The shape itself is the contract in TokenRation's [AGENTS.md](https://github.com/MilosRandelovic/tokenration/blob/main/AGENTS.md#contracts-and-fixtures). Nothing in this repository checks it: a reshape that `brew style` accepts passes this repository's CI, installed apps from 1.2.2 on log `unreadable cask` and announce nothing until the line is restored, and TokenRation's next release refuses the cask.
 
 ## Release
 
