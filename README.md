@@ -41,4 +41,4 @@ brew uninstall tokenration          # add --zap to also remove its preferences
 
 ---
 
-Releases (the notarized `TokenRation.zip` this cask downloads) live in the [TokenRation repo](https://github.com/MilosRandelovic/tokenration/releases); `release.sh` there builds them and updates this cask's `version`/`sha256`.
+Releases (the notarized `TokenRation.zip` this cask downloads) live in the [TokenRation repo](https://github.com/MilosRandelovic/tokenration/releases); its release workflow builds them and writes this cask's `version`/`sha256` with `scripts/update-cask.sh` in the cask pull request it opens here.
