@@ -10,7 +10,7 @@ brew trust MilosRandelovic/tokenration
 brew install tokenration
 ```
 
-Launch **TokenRation** from your Applications folder — it runs in the menu bar (no Dock icon). It needs at least one of the Claude Code, Codex or Grok Build CLIs installed and signed in; whichever are present are detected automatically. For Claude, click **Always Allow** on the one-time macOS Keychain prompt on first launch, so TokenRation can read the access token Claude Code saved there. There's no separate sign-in.
+Launch **TokenRation** from your Applications folder — it runs in the menu bar (no Dock icon). It needs at least one of the Claude Code, Codex or Grok Build CLIs installed and signed in; whichever are present are detected automatically. The Claude app counts as Claude Code once you have used its Code tab. If the Claude tab says you are not signed in, click **Sign in…** to sign Claude Code in through your browser. TokenRation has no sign-in of its own; see its [install notes](https://github.com/MilosRandelovic/tokenration#install) for more.
 
 ## Agent access (MCP)
 
