@@ -1,7 +1,7 @@
 cask "tokenration" do
-  version "1.2.2"
+  version "1.3.0"
   # Set by TokenRation CI when a release is published — not edited by hand.
-  sha256 "8bdb0aa822254d4c1463c9b950fa6746a5e5cc9be801d402e6d8a18e27f7f416"
+  sha256 "1078255ae5c4b6549954ea2a3a255d5bd2f31f0aa56dd68f4ecd902105320376"
 
   url "https://github.com/MilosRandelovic/tokenration/releases/download/v#{version}/TokenRation.zip"
   name "TokenRation"
